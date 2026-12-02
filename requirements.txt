@@ -5,4 +5,4 @@ plotly>=5.20,<7
 statsmodels>=0.14,<1
 scikit-learn>=1.4,<2
 prophet>=1.1.5,<2
-tensorflow>=2.16,<2.21
+tensorflow>=2.22,<2.23
